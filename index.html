@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>林家惠老師研究與著作</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* VOICE everyday academic: calm, precise, warm
+   IDEA a reprint shelf — each paper is a journal spine on the teacher's bookshelf
+   PICTURE SVG shelf of spines (one per paper), open-access spines in coral, others in deep blue
+   COLOUR white ground, oxford blue #0b1f4b band, coral #e0505f for open access, pale #eef2fb panels
+   TYPE Noto Serif TC 800 display + Noto Sans TC text
+   LAYOUT blue hero band: name and areas left, shelf right; phone: name, shelf, nav; list below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1226);--ink:light-dark(#13182a,#e8ecf6);--mute:light-dark(#55607a,#a6b0c8);--band:light-dark(#0b1f4b,#060d22);--bandink:#f3f5fb;--oa:light-dark(#d43f52,#ff7a86);--sub:light-dark(#2f5fb8,#7aa2ff);--panel:light-dark(#eef2fb,#121c38);--line:light-dark(#d9dfee,#24304f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sub)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{background:var(--band);color:var(--bandink);padding:10px max(5vw,16px);position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff1a}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+nav b{font-family:"Noto Serif TC",serif;font-size:17px;margin-right:auto}
+nav a{color:var(--bandink);text-decoration:none;font-size:15px;padding:8px 2px;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:#ff8a95;outline:none}
+.hero{background:var(--band);color:var(--bandink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:end}
+h1{font-family:"Noto Serif TC",serif;font-weight:800;font-size:clamp(36px,5vw,52px);line-height:1.08;letter-spacing:-.01em;margin:0 0 6px}
+h1 small{display:block;font-size:.42em;font-weight:600;opacity:.85;margin-top:10px;letter-spacing:0}
+.role{font-size:17px;margin:14px 0 18px;opacity:.92}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid #ffffff40;border-radius:999px;padding:4px 12px;font-size:14px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:26px}
+.stats div{font-size:14px;opacity:.9}
+.stats strong{display:block;font-family:"Noto Serif TC",serif;font-size:34px;line-height:1.1;opacity:1}
+.fig{position:relative;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font-family:"Noto Sans TC",sans-serif}
+.legend{display:flex;gap:18px;font-size:14px;margin-top:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+h2{font-family:"Noto Serif TC",serif;font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0 0 8px}
+.lead{color:var(--mute);margin:0 0 22px;max-width:62ch}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.tools button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--band);color:#fff;border-color:var(--band)}
+.tools button:focus-visible,#q:focus-visible{outline:3px solid var(--sub);outline-offset:2px}
+#q{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px;max-width:360px}
+.count{color:var(--mute);font-size:14px;margin-left:auto}
+.year{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:0 20px;border-top:2px solid var(--ink);padding-top:14px;margin-top:26px}
+.year>h3{font-family:"Noto Serif TC",serif;font-size:28px;margin:0;line-height:1}
+.pubs{list-style:none;margin:0;padding:0}
+.pub{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.pub:last-child{border-bottom:0;margin-bottom:0}
+.pub h4{font-size:18px;line-height:1.45;margin:0 0 6px;font-weight:700}
+.au{margin:0;color:var(--mute);font-size:15px}
+.au b{color:var(--ink)}
+.src{margin:4px 0 10px;font-size:15px}
+.src em{font-style:italic}
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.badge{font-size:13px;padding:3px 10px;border-radius:6px;font-weight:500;white-space:nowrap}
+.b-oa{background:color-mix(in srgb,var(--oa) 16%,transparent);color:var(--oa)}
+.b-sub{background:color-mix(in srgb,var(--sub) 14%,transparent);color:var(--sub)}
+.b-role{background:var(--panel);color:var(--ink)}
+.b-if{background:var(--band);color:#fff;font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:15px}
+.links a{font-weight:500}
+.empty{padding:30px;background:var(--panel);border-radius:12px;color:var(--mute)}
+.areas{background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card .n{font-family:"Noto Serif TC",serif;font-size:15px;color:var(--oa);margin-top:10px;display:block}
+.policy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.policy .card{border-top:6px solid var(--oa)}
+.policy .card.s{border-top-color:var(--sub)}
+.policy ul{margin:8px 0 0;padding-left:1.2em;font-size:15px}
+footer{background:var(--band);color:var(--bandink)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}
+footer a{color:#ffb3ba}
+footer p{margin:4px 0}
+.note{font-size:13px;opacity:.8}
+.en{font-weight:400;color:var(--mute);font-size:.82em}
+h2 .en,h3 .en{display:block;font-family:"Noto Sans TC",sans-serif;margin-top:4px}
+.sc{background:var(--panel)}
+.scgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-bottom:32px}
+.sk{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--sub);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.sk .ab{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:800;line-height:1;color:var(--sub)}
+.sk h4{margin:4px 0 0;font-size:17px;line-height:1.4}
+.sk p{margin:0;font-size:14px;color:var(--mute)}
+.sk .fx{font-size:14px;color:var(--ink)}
+.sk a{font-size:14px;margin-top:auto;padding-top:6px}
+.sk .eo{background:var(--panel);border-radius:8px;padding:8px 10px;color:var(--ink)}
+.sk .eo a{margin:0;padding:0}
+.lic,.done{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.lic h3,.done h3{font-family:"Noto Serif TC",serif;font-size:26px;margin:0 0 18px}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
+.fgrid label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500}
+.fgrid .wide{grid-column:1/-1}
+.fgrid input:not([type=checkbox]),.fgrid select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-weight:400}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0}
+legend{font-size:15px;font-weight:500;padding:0 6px}
+.chk{display:flex;flex-wrap:wrap;gap:4px 22px}
+.chk label{flex-direction:row!important;align-items:center;gap:8px!important;font-weight:400!important;min-height:40px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--sub)}
+.fgrid input:focus-visible,.fgrid select:focus-visible,input[type=checkbox]:focus-visible{outline:3px solid var(--sub);outline-offset:2px}
+.terms{margin:22px 0 14px;padding:16px 18px;background:var(--panel);border-radius:12px;font-size:15px;max-height:340px;overflow:auto}
+.terms ol{margin:0;padding-left:1.4em}
+.terms li{margin-bottom:10px}
+.terms li span{display:block;color:var(--mute);font-size:14px}
+.agree{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.agree input{margin-top:4px;flex:none}
+.fmsg{min-height:1.4em;color:var(--oa);font-size:14px;margin:8px 0 0}
+.done{margin-top:20px;border-color:var(--sub);border-width:2px}
+.done h4{font-size:18px;margin:26px 0 10px}
+.qdl{display:grid;gap:10px}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:8px}
+.st{background:var(--panel);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.st p{margin:0;font-size:15px}
+#qwrap h4{font-size:18px;margin:22px 0 10px}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}}
+.qr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:10px 14px;background:var(--panel);border-radius:10px}
+.qr b{font-size:15px}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+pre{white-space:pre-wrap;font-size:14px;background:var(--panel);padding:14px;border-radius:10px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;margin-top:14px}
+@media(max-width:600px){.fgrid{grid-template-columns:minmax(0,1fr)}.qr{display:flex;flex-wrap:wrap;gap:8px;padding:12px}.qr b{width:100%}.qr .btn{flex:1 1 130px;text-align:center;min-width:0;padding:8px 12px;line-height:1.35}}
+@media(max-width:600px){nav{position:static;padding:8px 16px}nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:4px 16px;-webkit-overflow-scrolling:touch}nav b{width:auto;flex:none;margin-right:8px}nav a{flex:none;white-space:nowrap}html{scroll-padding-top:12px}}
+.gr{border-top:1px solid var(--line)}
+.gtools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.gf{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.gf[aria-pressed=true]{background:var(--band);color:#fff;border-color:var(--band)}
+.gf:focus-visible{outline:3px solid var(--sub);outline-offset:2px}
+.gl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:8px}
+.gi{position:relative;padding:0 0 26px 26px}
+.gi::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--sub)}
+.gi.nstc::before{border-color:var(--oa)}
+.gy{font-family:"Noto Serif TC",serif;font-size:15px;color:var(--mute);margin:0}
+.gi h3{font-size:18px;line-height:1.45;margin:4px 0 8px}
+.gm{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px;color:var(--mute)}
+.gm .badge{font-size:13px}
+.b-nstc{background:color-mix(in srgb,var(--oa) 16%,transparent);color:var(--oa)}
+.dl{border-bottom:1px solid var(--line)}
+.dlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.dc{border:1px solid var(--line);border-left:6px solid var(--oa);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.dc .meta{font-size:14px;color:var(--mute);margin:0}
+.dc h4{margin:0;font-size:17px;line-height:1.45}
+.dc .lic{font-size:13px;color:var(--oa);font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;font:inherit;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.btn.p{background:var(--oa);border-color:var(--oa);color:#fff}
+.btn.p .en{color:#fff}
+.btn:focus-visible,#copyMail:focus-visible{outline:3px solid var(--sub);outline-offset:2px}
+.cmsg{font-size:13px;color:var(--mute);min-height:1.2em}
+.dlh{font-family:"Noto Serif TC",serif;font-size:22px;margin:40px 0 6px}
+.req{display:grid;gap:10px}
+.rq{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;background:var(--panel);border-radius:10px}
+.rq p{margin:0;font-size:15px}
+.rq small{color:var(--mute);font-size:13px}
+.mail{margin-top:16px}
+#copyMail{font:inherit;font-size:14px;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+@media(max-width:600px){.rq{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:240px}.policy{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:minmax(0,1fr)}.year>h3{margin-bottom:12px}.count{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:no-preference){.spine{transition:transform .25s}.spine:hover{transform:translateY(-8px)}}
+</style>
+</head>
+<body>
+<nav aria-label="主選單"><div class="wrap">
+<b>林家惠 Lin Chia-Hui</b>
+<a href="#scales">量表授權 Scales</a>
+<a href="#qwrap">問卷下載</a>
+<a href="#dl">全文下載</a>
+<a href="#pubs">期刊論文</a>
+<a href="#grants">研究計畫</a>
+<a href="#oa">授權說明</a>
+<a href="#areas">研究領域</a>
+<a href="#contact">聯絡</a>
+</div></nav>
+
+<header class="hero band"><div class="wrap">
+<div>
+<h1>林家惠 助理教授<small>Chia-Hui Lin, PhD, RN</small></h1>
+<p class="role">長庚科技大學 嘉義分部 護理系<br>國立臺北護理健康大學 護理博士</p>
+<ul class="tags">
+<li>長期照護</li><li>衰弱預防</li><li>安寧緩和</li><li>靈性照護</li><li>生死學</li><li>社區健康促進</li><li>護理教育</li>
+</ul>
+<div class="stats" id="stats"></div>
+</div>
+<div>
+<div class="fig" id="shelfBox" aria-label="期刊論文書架圖，每一本書代表一篇論文"><svg id="shelf" role="img"></svg></div>
+<div class="legend"><span><i style="background:#ff7a86"></i>開放取用，可直接閱讀全文</span><span><i style="background:#9db8ff"></i>訂閱期刊，連結至出版社</span></div>
+</div>
+</div></header>
+
+<main>
+<section class="band sc" id="scales"><div class="wrap">
+<h2>量表授權使用 <span class="en">Scale License &amp; Downloads</span></h2>
+<p class="lead">以下為林家惠老師研究團隊發展或翻譯的評估工具，免費授權用於非營利之學術研究、教學與臨床照護品質改善。請先填寫線上授權申請表（授權同意書會自動寄到您的信箱），再勾選同意條款下載問卷。<br><span class="en">These instruments are licensed free of charge for non-commercial research, teaching and quality improvement. Apply online (the agreement will be emailed to you), then accept the terms to download the questionnaires.</span></p>
+
+<div class="scgrid" id="scGrid"></div>
+
+<div class="lic">
+<h3>授權申請 <span class="en">License application</span></h3>
+<div class="steps">
+<div class="st"><b>步驟一 Step 1</b><p>填寫線上授權申請表。送出後，系統會自動將授權同意書（含授權編號）寄到您的電子郵件。<br><span class="en">Complete the online application form. The license agreement with your license number will be emailed to you automatically.</span></p>
+<a class="btn p" href="https://docs.google.com/forms/d/e/1FAIpQLSegkaI-qNR6DCtjHsh5j9yGkjrNNZYEOnsQAAs0PnoTIpkLEA/viewform">填寫線上授權申請表 <span class="en">&nbsp;Apply online</span></a></div>
+<div class="st"><b>步驟二 Step 2</b><p>閱讀下方授權條款，直接下載所需問卷。<br><span class="en">Read the terms below and download the questionnaires.</span></p>
+<a class="btn" href="#qwrap">前往問卷下載 <span class="en">&nbsp;Go to downloads</span></a></div>
+</div>
+<div class="terms" id="terms"></div>
+<div id="qwrap">
+<h4>問卷下載 <span class="en">Questionnaire downloads</span></h4>
+<p class="lead" style="margin:0 0 12px">下載及使用即表示您同意上述授權條款，並請先完成線上授權申請。檔案由 Google 雲端硬碟提供。<br><span class="en">By downloading, you agree to the terms above. Please complete the online application first.</span></p>
+<div id="qdl" class="qdl"></div>
+<p class="fmsg" id="dmsg" aria-live="polite"></p>
+</div>
+</div>
+</div></section>
+
+<section class="band dl" id="dl"><div class="wrap">
+<h2>全文下載專區</h2>
+<p class="lead">以下論文以創用 CC 授權開放取用，歡迎教學、研究使用及轉載，使用時請註明出處。點「下載 PDF」會由出版社網站提供正式版全文。</p>
+<div class="dlgrid" id="dlGrid"></div>
+</div></section>
+
+<section class="band" id="pubs"><div class="wrap">
+<h2>期刊論文</h2>
+<p class="lead">依出版年份排列。<b>粗體</b>為林家惠老師；標示「開放取用」的論文可點「閱讀全文」免費下載。英文期刊標示的 IF 為 2025 年 Journal Impact Factor（Clarivate JCR，2026 年 6 月公布）。</p>
+<div class="tools" role="toolbar" aria-label="篩選論文">
+<button type="button" id="f-all" data-f="all" aria-pressed="true">全部</button>
+<button type="button" id="f-oa" data-f="oa" aria-pressed="false">開放取用全文</button>
+<button type="button" id="f-first" data-f="first" aria-pressed="false">第一作者</button>
+<button type="button" id="f-zh" data-f="zh" aria-pressed="false">中文期刊</button>
+<input id="q" type="search" placeholder="搜尋題目、期刊、關鍵字" aria-label="搜尋論文">
+<span class="count" id="count" aria-live="polite"></span>
+</div>
+<div id="list"></div>
+</div></section>
+
+<section class="band gr" id="grants"><div class="wrap">
+<h2>研究計畫</h2>
+<p class="lead">近年主持及參與之研究與實踐計畫。</p>
+<div class="gtools" role="toolbar" aria-label="篩選計畫">
+<button type="button" class="gf" data-g="all" aria-pressed="true">全部</button>
+<button type="button" class="gf" data-g="國科會" aria-pressed="false">國科會</button>
+<button type="button" class="gf" data-g="教育部" aria-pressed="false">教育部</button>
+<button type="button" class="gf" data-g="other" aria-pressed="false">其他</button>
+</div>
+<ol class="gl" id="gList"></ol>
+</div></section>
+
+<section class="band areas" id="oa"><div class="wrap">
+<h2>開放取用與授權說明</h2>
+<p class="lead">網站只放出版社授權可公開的全文連結；訂閱期刊的論文僅提供題目、摘要出處與 DOI。</p>
+<div class="policy">
+<div class="card"><h3>開放取用期刊（可放全文）</h3>
+<p>BMC Nursing、BMC Geriatrics、Nutrients、Healthcare、Geriatrics 皆為開放取用期刊，文章以創用 CC 授權發表，可直接連結至 PubMed Central 全文。</p>
+<ul id="oaList"></ul></div>
+<div class="card s"><h3>訂閱期刊（僅列書目）</h3>
+<p>Nurse Education in Practice、Geriatric Nursing（Elsevier）與 Cancer Nursing（Wolters Kluwer）為訂閱制，網站僅連結 DOI。若出版社允許張貼作者接受稿（accepted manuscript），可再補上。</p>
+<ul id="subList"></ul></div>
+</div>
+</div></section>
+
+<section class="band" id="areas"><div class="wrap">
+<h2>研究領域</h2>
+<p class="lead">研究從社區長者的衰弱預防，延伸到長照人力的職能建構，以及護生的靈性照護與文化能力。</p>
+<div class="grid" id="areaGrid"></div>
+</div></section>
+</main>
+
+<footer class="band" id="contact"><div class="wrap">
+<div>
+<p style="font-family:'Noto Serif TC',serif;font-size:22px">林家惠 助理教授</p>
+<p>長庚科技大學 嘉義分部 護理系</p>
+<p>613 嘉義縣朴子市嘉朴路西段 2 號</p>
+</div>
+<div>
+<p>電子郵件：<a href="mailto:linchiahui@mail.cgust.edu.tw">linchiahui@mail.cgust.edu.tw</a></p>
+<p>系所教師頁：<a href="https://cyns.cgust.edu.tw/p/406-1022-48985,r3312.php">長庚科大嘉義護理系</a></p>
+<p class="note">書目資料整理自 PubMed 與期刊網站，更新至 2026 年 12 月。</p>
+</div>
+</div></footer>
+
+<script>
+{
+const P=[
+{y:2026,zh:true,first:false,role:"通訊作者",au:"楊式興、紀妙青、<b>林家惠</b>",t:"走進智慧醫療產業：智慧呼吸照護科技實作之學生學習反思與教學建議",j:"長庚科技學刊",ab:"長庚科技學刊",v:"45, 45–56",doi:"10.6192/CGUST.202612_(45).4",oa:false,k:"智慧醫療 呼吸照護 AI 實作 學習反思 教學 Kolb smart healthcare respiratory"},
+{y:2026,zh:true,first:false,role:"通訊作者",au:"李霖昇、陳慧秦、<b>林家惠</b>",t:"AI 驅動居家智慧呼吸照護：概念架構與臺灣實務導入挑戰",j:"長庚科技學刊",ab:"長庚科技學刊",v:"45, 27–44",doi:"10.6192/CGUST.202612_(45).3",oa:false,k:"AI 居家 呼吸照護 遠距監測 智慧照護 home respiratory care"},
+{y:2026,zh:false,first:false,role:"通訊作者",au:"Liang HF, Wu CY, Lu HJ, Yang YH, <b>Lin CH</b>",t:"The nursing student resilience scale-social and emotional learning (NSRS-SEL): Development and psychometric validation",j:"Nurse Education in Practice",ab:"NEP",v:"95, 104945",doi:"10.1016/j.nepr.2026.104945",oa:false,k:"復原力 護生 量表 resilience"},
+{y:2026,zh:false,first:true,role:"第一作者",au:"<b>Lin CH</b>, Liu MY",t:"Efficacy of a nurse-led frailty prevention program on frailty reduction and functional health improvement in community-dwelling older adults in Taiwan: a quasi-experimental longitudinal study",j:"Geriatric Nursing",ab:"Geriatr Nurs",v:"71, 104102",doi:"10.1016/j.gerinurse.2026.104102",oa:false,k:"衰弱 社區 長者 TRX frailty"},
+{y:2026,zh:false,first:false,role:"共同作者",au:"Huang CH, <b>Lin CH</b>, Huang LL, Konara Mudiyanselage SP, Tsai CS, Ku HC",t:"The mediating role of quality of life in the relationship between cancer-related fatigue and mental distress among breast cancer survivors",j:"Cancer Nursing",ab:"Cancer Nurs",v:"線上優先刊登",doi:"10.1097/NCC.0000000000001594",oa:false,k:"乳癌 疲憊 生活品質 cancer fatigue"},
+{y:2026,zh:false,first:true,role:"第一作者",au:"<b>Lin CH</b>, Liu MY, Pan MY, Chang PH, Tsai CM",t:"Developing a culturally appropriate core competency training curriculum for eating support healthcare aides: a modified Delphi study",j:"BMC Geriatrics",ab:"BMC Geriatr",v:"26(1)",doi:"10.1186/s12877-026-07182-7",oa:true,pmc:"PMC13011422",k:"介護食士 照顧服務員 德菲 delphi 長照"},
+{y:2026,zh:false,first:true,role:"第一作者",au:"<b>Lin CH</b>, Tsai CM",t:"Psychometric properties of the Taiwanese version of the spiritual care-giving scale: an exploratory cross-sectional study with nursing students",j:"BMC Nursing",ab:"BMC Nurs",v:"25, 277",doi:"10.1186/s12912-026-04352-1",oa:true,pmc:"PMC13020178",k:"靈性照護 量表 護生 spiritual"},
+{y:2026,zh:false,first:false,role:"通訊作者",au:"Liang HF, Wu YC, Wu CY, Yang YH, <b>Lin CH</b>",t:"Development and validation of a cultural competence perception inventory for nurses",j:"Nurse Education in Practice",ab:"NEP",v:"90, 104647",doi:"10.1016/j.nepr.2025.104647",oa:false,k:"文化能力 量表 cultural competence"},
+{y:2025,zh:false,first:true,role:"第一作者",au:"<b>Lin CH</b>, Liu MY",t:"Development and validation of the Eating Support for Healthcare Aides (ESHA) questionnaire in long-term care",j:"Nutrients",ab:"Nutrients",v:"17(20), 3235",doi:"10.3390/nu17203235",oa:true,pmc:"PMC12567063",k:"進食支持 吞嚥 照顧服務員 營養 dysphagia"},
+{y:2025,zh:true,first:true,role:"第一作者",au:"<b>林家惠</b>、劉明宜、潘美玉、蔡家梅、張鵬祥、石惠美",t:"進食支持照顧服務員職能發展之初探研究",j:"長期照護雜誌",ab:"長期照護",v:"28(1)",url:"https://www.edubook.com.tw/CallforPaper/LTC/",oa:false,k:"介護食士 照顧服務員 職能 長照"},
+{y:2023,zh:false,first:true,role:"第一作者",au:"<b>Lin CH</b>, Liu MY, Chen NF",t:"Frailty Prevention Care Management Program (FPCMP) on frailty and health function in community-dwelling older adults: a quasi-experimental trial protocol",j:"Healthcare",ab:"Healthcare",v:"11(24), 3188",doi:"10.3390/healthcare11243188",oa:true,pmc:"PMC10743154",k:"衰弱 預防 研究計畫書 frailty TRX"},
+{y:2022,zh:false,first:true,role:"第一作者",au:"<b>Lin CH</b>, Liu CY, Huang CC, Rong JR",t:"Frailty and quality of life among older adults in communities: the mediation effects of daily physical activity and healthy life self-efficacy",j:"Geriatrics",ab:"Geriatrics",v:"7(6), 125",doi:"10.3390/geriatrics7060125",oa:true,pmc:"PMC9680389",k:"衰弱 生活品質 自我效能 中介"},
+{y:2021,zh:false,first:true,role:"第一作者",au:"<b>Lin CH</b>, Liu CY, Rong JR",t:"Psychometric properties of the Taiwanese version of the Tilburg Frailty Indicator for community-dwelling older adults",j:"Healthcare",ab:"Healthcare",v:"9(9), 1193",doi:"10.3390/healthcare9091193",oa:true,pmc:"PMC8472410",k:"衰弱 量表 TFI frailty"},
+{y:2019,zh:true,first:true,role:"第一作者",au:"<b>林家惠</b>、徐苙耘、王姿懿",t:"掌握人生－社區高齡者布袋戲懷舊方案成效之初探",j:"福祉科技與服務管理學刊",ab:"福祉科技",v:"7(4), 310–322",doi:"10.6283/JOCSG.201912_7(4).310",oa:false,k:"社區 高齡者 長者 布袋戲 懷舊 reminiscence"},
+{y:2019,zh:true,first:true,role:"第一作者",au:"<b>林家惠</b>",t:"頭頸部癌症存活者的多層面疼痛管理",j:"彰化護理",ab:"彰化護理",v:"26(1), 9–13",doi:"10.6647/CN.201903_26(1).0004",oa:false,k:"頭頸部癌症 癌症存活者 疼痛 腫瘤 cancer pain"},
+{y:2017,zh:true,first:true,role:"第一作者",au:"<b>林家惠</b>、林正耀、陳應輝",t:"癌症存活者的疼痛管理與成癮性止痛藥品使用困境",j:"台灣醫學",ab:"台灣醫學",v:"21(4), 412–416",doi:"10.6320/FJM.2017.21(4).11",oa:false,k:"癌症存活者 疼痛 成癮性止痛藥 鴉片類 cancer pain opioid"},
+{y:2017,zh:true,first:true,role:"第一作者",au:"<b>林家惠</b>、王枝燦",t:"探討癌症病人疼痛與失志狀態之關聯",j:"護理雜誌",ab:"護理雜誌",v:"64(1), 51–60",doi:"10.6224/JN.000008",oa:false,k:"癌症 疼痛 失志 demoralization cancer pain"}
+];
+const IF={"Nurse Education in Practice":"4.5","Geriatric Nursing":"2.9","Cancer Nursing":"2.6","BMC Geriatrics":"4.5","BMC Nursing":"5.2","Nutrients":"5.8","Healthcare":"3.4","Geriatrics":"2.4"};
+const A=[
+["衰弱預防與社區長者","臺灣版 Tilburg 衰弱量表、衰弱與生活品質的中介模式、護理主導的 TRX 衰弱預防方案，以及社區高齡者懷舊方案。",["frailty","衰弱","高齡者"]],
+["長照人力與進食支持","建構進食支持照顧服務員（介護食士）的核心職能與培訓課程，並發展評量工具。",["進食","介護","Eating"]],
+["靈性照護與生死教育","護生靈性照護能力量表的在地化，結合生死學與靈性護理教學。",["spiritual","靈性"]],
+["護理教育與量表發展","護生復原力、文化能力等量表的發展與信效度驗證。",["resilience","cultural","復原力","文化"]],
+["腫瘤護理","癌症病人與存活者的疼痛、失志、癌因性疲憊與心理困擾。",["cancer","乳癌","癌症"]],
+["安寧緩和與疼痛控制","癌症疼痛管理、成癮性止痛藥品使用困境，以及末期照護與家屬照顧經驗。",["疼痛","失志"]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const link=p=>p.doi?"https://doi.org/"+p.doi:p.url;
+const nOA=P.filter(p=>p.oa).length,nFirst=P.filter(p=>p.first).length;
+document.getElementById("stats").innerHTML=`<div><strong>${P.length}</strong>篇期刊論文</div><div><strong>${nFirst}</strong>篇第一作者</div><div><strong>8</strong>項主持計畫</div><div><strong>5</strong>個授權量表</div>`;
+let F="all";
+const list=document.getElementById("list"),q=document.getElementById("q"),count=document.getElementById("count");
+function render(){
+const s=q.value.trim().toLowerCase();
+const r=P.filter(p=>(F==="all"||(F==="oa"&&p.oa)||(F==="first"&&p.first)||(F==="zh"&&p.zh))&&(!s||(p.t+p.j+p.k+p.au).toLowerCase().includes(s)));
+count.textContent=`顯示 ${r.length} / ${P.length} 篇`;
+if(!r.length){list.innerHTML='<div class="empty">沒有符合的論文，試試其他關鍵字或切回「全部」。</div>';return}
+const ys=[...new Set(r.map(p=>p.y))];
+list.innerHTML=ys.map(y=>`<div class="year"><h3>${y}</h3><ul class="pubs">${r.filter(p=>p.y===y).map(p=>`<li class="pub">
+<h4>${esc(p.t)}</h4><p class="au">${p.au}</p>
+<p class="src"><em>${esc(p.j)}</em>, ${esc(p.v)}${p.doi?` · DOI ${esc(p.doi)}`:""}</p>
+<div class="badges">${IF[p.j]?`<span class="badge b-if">IF ${IF[p.j]}</span>`:""}${p.oa?'<span class="badge b-oa">開放取用</span>':p.zh?'<span class="badge b-sub">中文期刊</span>':'<span class="badge b-sub">訂閱期刊</span>'}<span class="badge b-role">${p.role}</span></div>
+<div class="links">${p.oa?`<a href="https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/">閱讀全文（PMC）</a>`:""}<a href="${link(p)}">${p.doi?"出版社頁面":"期刊網站"}</a></div>
+</li>`).join("")}</ul></div>`).join("");
+}
+document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{F=b.dataset.f;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()}));
+q.addEventListener("input",render);
+render();
+const PDF={
+"10.1186/s12877-026-07182-7":["https://link.springer.com/content/pdf/10.1186/s12877-026-07182-7.pdf","創用 CC 授權（BMC 開放取用）"],
+"10.1186/s12912-026-04352-1":["https://link.springer.com/content/pdf/10.1186/s12912-026-04352-1.pdf","創用 CC 授權（BMC 開放取用）"],
+"10.3390/nu17203235":["https://www.mdpi.com/2072-6643/17/20/3235/pdf","CC BY 4.0（MDPI 開放取用）"],
+"10.3390/healthcare11243188":["https://www.mdpi.com/2227-9032/11/24/3188/pdf","CC BY 4.0（MDPI 開放取用）"],
+"10.3390/geriatrics7060125":["https://www.mdpi.com/2308-3417/7/6/125/pdf","CC BY 4.0（MDPI 開放取用）"],
+"10.3390/healthcare9091193":["https://www.mdpi.com/2227-9032/9/9/1193/pdf","CC BY 4.0（MDPI 開放取用）"]
+};
+const plain=s=>s.replace(/<[^>]+>/g,"");
+const cite=p=>`${plain(p.au)} (${p.y}). ${p.t}. ${p.j}, ${p.v}.${p.doi?" https://doi.org/"+p.doi:""}`;
+document.getElementById("dlGrid").innerHTML=P.filter(p=>p.oa).map((p,i)=>`<article class="dc">
+<p class="meta">${p.y} · ${esc(p.j)}${IF[p.j]?` · IF ${IF[p.j]}`:""}</p><h4>${esc(p.t)}</h4>
+<span class="lic">${esc(PDF[p.doi][1])}</span>
+<div class="acts"><a class="btn p" href="${PDF[p.doi][0]}">下載 PDF</a><a class="btn" href="https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/">線上閱讀</a><button type="button" class="btn" id="cite-${i}" data-c="${esc(cite(p))}">複製引用格式</button></div>
+<span class="cmsg" aria-live="polite"></span></article>`).join("");
+document.getElementById("dlGrid").addEventListener("click",e=>{const b=e.target.closest("button[data-c]");if(!b)return;const m=b.parentElement.nextElementSibling;navigator.clipboard.writeText(b.dataset.c).then(()=>{m.textContent="已複製引用格式（APA）"},()=>{m.textContent=b.dataset.c})});
+const SC=[
+{id:"SCGS-T",zh:"臺灣版靈性照護量表",en:"Taiwanese version of the Spiritual Care-Giving Scale",fx:"35 題・5 因素 / 35 items, 5 factors",who:"護理學生 Nursing students",orig:"原量表 Original scale: Tiew & Creedy",eo:{ref:"Tiew LH, Creedy DK (2012). Development and preliminary validation of a composite Spiritual Care-Giving Scale. International Journal of Nursing Studies, 49(6), 682–690.",doi:"10.1016/j.ijnurstu.2011.11.014"},doi:"10.1186/s12912-026-04352-1",ref:"Lin CH, Tsai CM (2026). BMC Nursing, 25, 277.",zf:"https://drive.google.com/uc?export=download&id=1-jqpgIcmZ25NBmZjTi4aV7_tBLgJxQTj",ef:""},
+{id:"TFI-T",zh:"臺灣版 Tilburg 衰弱量表",en:"Taiwanese version of the Tilburg Frailty Indicator",fx:"15 題・3 向度・切點 5.5 / 15 items, 3 domains, cutoff 5.5",who:"社區長者 Community-dwelling older adults",orig:"原量表 Original scale: Gobbens et al.",eo:{ref:"Gobbens RJJ, van Assen MALM, Luijkx KG, Wijnen-Sponselee MT, Schols JMGA (2010). The Tilburg Frailty Indicator: psychometric properties. Journal of the American Medical Directors Association, 11(5), 344–355.",doi:"10.1016/j.jamda.2009.11.003"},doi:"10.3390/healthcare9091193",ref:"Lin CH, Liu CY, Rong JR (2021). Healthcare, 9(9), 1193.",zf:"https://drive.google.com/uc?export=download&id=1BNEo6HVqsiN_PxZUExCeWnTqJQHho_NO",ef:""},
+{id:"ESHA",zh:"照顧服務員進食支持問卷",en:"Eating Support for Healthcare Aides Questionnaire",fx:"47 題・知識／態度／行為 / 47 items: knowledge, attitude, behavior",who:"長照照顧服務員 Long-term care healthcare aides",orig:"",doi:"10.3390/nu17203235",ref:"Lin CH, Liu MY (2025). Nutrients, 17(20), 3235.",zf:"https://drive.google.com/uc?export=download&id=1kAKxgzerYiYqwYX7bll_55sv0XJnwSrX",ef:"https://drive.google.com/uc?export=download&id=1uuWhsy8ghc5IOtp-roDLhxpAIO_WY2NZ"},
+{id:"NSRS-SEL",zh:"護生復原力量表－社會情緒學習版",en:"Nursing Student Resilience Scale–Social and Emotional Learning",fx:"22 題・3 因素 / 22 items, 3 factors",who:"護理學生 Nursing students",orig:"",doi:"10.1016/j.nepr.2026.104945",ref:"Liang HF, Wu CY, Lu HJ, Yang YH, Lin CH (2026). Nurse Education in Practice, 95, 104945.",zf:"https://drive.google.com/uc?export=download&id=15MHGLI3mTTPVJwk5TEqfBu2pp1fYkAef",ef:"https://drive.google.com/uc?export=download&id=1GV2B235i3xC_aSi5x9yCfXzfaZkv_D4q"},
+{id:"CCPI",zh:"護理人員文化能力知覺量表",en:"Cultural Competence Perception Inventory",fx:"23 題・4 因素 / 23 items, 4 factors",who:"護理人員與護生 Nurses and nursing students",orig:"",doi:"10.1016/j.nepr.2025.104647",ref:"Liang HF, Wu YC, Wu CY, Yang YH, Lin CH (2026). Nurse Education in Practice, 90, 104647.",zf:"https://drive.google.com/uc?export=download&id=1FMGXPorpUC9Wl7jhX84kDgVv8ChaE-04",ef:"https://drive.google.com/uc?export=download&id=1QbRJAF4kaVT58x7iuu_omMYbWogr81Wh"}
+];
+const T=[
+["本授權為非專屬、不可轉讓之免費授權，僅限非營利之學術研究、教學及臨床照護品質改善使用。","This is a non-exclusive, non-transferable, royalty-free license for non-commercial research, teaching and quality improvement only."],
+["使用者不得將量表販售、收費提供或用於任何商業用途。","The instruments may not be sold, offered for a fee, or used for any commercial purpose."],
+["使用時應保持題目內容、題序與計分方式完整；如需修改、刪減題目或翻譯成其他語言，應事先以書面取得作者同意。","Item wording, order and scoring must be kept intact. Any modification, shortening or translation requires prior written consent from the author."],
+["發表或報告研究結果時，應引用本頁所列之原始文獻。","Any publication or report must cite the original article listed on this page."],
+["臺灣版 SCGS-T 與 TFI-T 譯自國外原量表，原量表版權屬原作者所有；使用者應自行遵守原作者之使用規範。","SCGS-T and TFI-T are Taiwanese versions of existing instruments; copyright of the original scales remains with their authors, whose terms users must also follow."],
+["量表不得單獨作為臨床診斷依據。作者不對使用者之研究設計、資料解讀或使用結果負責。","The instruments are not a stand-alone diagnostic tool. The author is not responsible for users' study design, interpretation or outcomes."],
+["歡迎於研究完成後將結果摘要分享予作者，以利量表持續發展。","Users are encouraged to share a summary of their findings with the author to support further development of the instruments."]
+];
+document.getElementById("terms").innerHTML=`<p><b>授權條款 Terms of use</b></p><ol>${T.map(t=>`<li>${t[0]}<span>${t[1]}</span></li>`).join("")}</ol>`;
+document.getElementById("scGrid").innerHTML=SC.map(s=>`<article class="sk"><span class="ab">${s.id}</span><h4>${s.zh}<br><span class="en">${s.en}</span></h4><p class="fx">${s.fx}</p><p>適用對象 For: ${s.who}</p>${s.orig?`<p>${s.orig}</p>`:""}${s.eo?`<p class="eo">英文版請洽原作者取得授權<br><span class="en">For the English version, please contact the original authors.</span><br><a href="https://doi.org/${s.eo.doi}">原作者文獻 Original article</a></p>`:""}<a href="https://doi.org/${s.doi}">引用文獻 Reference</a></article>`).join("");
+let DL=null;try{window.claude?.use?.("downloads").then(d=>{DL=d},()=>{})}catch(e){}
+const $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
+const qb=(s,u,t,nm)=>u?`<a class="btn p" href="${u}" target="_blank" rel="noopener">${t}</a>`:`<span class="btn" aria-disabled="true">${t}・檔案準備中</span>`;
+$("qdl").innerHTML=SC.map(s=>`<div class="qr"><b>${s.id} ${s.zh}</b>${qb(s,s.zf,"中文版 PDF",s.id+"_中文版.pdf")}${s.eo?`<a class="btn" href="https://doi.org/${s.eo.doi}">英文版請洽原作者 Contact original authors</a>`:qb(s,s.ef,"English PDF",s.id+"_English.pdf")}</div>`).join("");
+const G=[
+{y:"115",ag:"國科會",k:"國科會",cat:"國科會智慧雨林產業創生計畫",t:"智慧呼吸照護 AI 系統之場域實證與跨域教育推動計畫",p:"2026/10–2027/03",no:"NSTC 115-2622-8-255-003",role:"共同主持人"},
+{y:"115–116",ag:"教育部",k:"教育部",cat:"教育部智慧雨林人才育成計畫（課群計畫）",t:"AI 導入呼吸照護之智慧照護解方 2.0",p:"2026–2027",role:"共同主持人"},
+{y:"115",ag:"國科會",k:"國科會",cat:"國科會專題研究計畫",t:"進食安全智慧科技教育系統之導入：應用 App 影像辨識輔助於長照專業人員訓練與評值",p:"2026/08–2027/07",no:"NMRPF6R0081"},
+{y:"114",ag:"國科會",k:"國科會",cat:"國科會專題研究計畫",t:"以可信任專業活動建構「臺灣介護食士」核心職能能力教育課程及成效評量",p:"2025/08–2026/07",no:"NMRPF6Q0041"},
+{y:"114",ag:"教育部",k:"教育部",cat:"教育部教學實踐研究計畫",t:"融入自主學習引導模式的混成式教學以落實健康促進的教學實踐研究",p:"2025/08–2026/07"},
+{y:"114",ag:"衛福部",k:"other",cat:"政府委辦計畫",t:"114–115 年度「兒童及青少年心理健康促進計畫」",p:"2025/09–2026/12"},
+{y:"113",ag:"國科會",k:"國科會",cat:"國科會專題研究計畫",t:"發展與驗證「臺灣介護食士」職能核心能力及職能為導向教育訓練之研究",p:"2024/08–2025/07",no:"NMRPF6P0051"},
+{y:"113",ag:"教育部",k:"教育部",cat:"教育部教學實踐研究計畫",t:"後疫情時代之生死課題：融入新冠肺炎議題之生死關懷、反思與教學實踐",p:"2024/08–2025/07"},
+{y:"112",ag:"科普",k:"other",cat:"科普推廣計畫",t:"科普活動：STEM 精準健康領域—女性科學家推廣計畫（主題三）",p:"2023/08–2024/07"},
+{y:"111",ag:"校內",k:"other",cat:"校內研究計畫",t:"應用預防衰弱護理管理計畫於社區長者衰弱與健康功能之成效探討",p:"2023/01–2024/12"}
+];
+let GF="all";
+function renderG(){const r=G.filter(g=>GF==="all"||g.k===GF);document.getElementById("gList").innerHTML=r.map(g=>`<li class="gi${g.ag==="國科會"?" nstc":""}"><p class="gy">${g.y} 年度・${g.p}</p><h3>${esc(g.t)}</h3><div class="gm"><span class="badge ${g.ag==="國科會"?"b-nstc":"b-sub"}">${g.cat}</span><span class="badge b-role">${g.role||"計畫主持人"}</span>${g.no?`<span>計畫編號 ${g.no}</span>`:""}</div></li>`).join("")}
+document.querySelectorAll(".gf").forEach(b=>b.addEventListener("click",()=>{GF=b.dataset.g;document.querySelectorAll(".gf").forEach(x=>x.setAttribute("aria-pressed",x===b));renderG()}));
+renderG();
+let userMoved=false;
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.getAttribute("href").slice(1));if(!t)return;e.preventDefault();userMoved=true;const y=t.getBoundingClientRect().top+(window.scrollY||document.documentElement.scrollTop)-8;try{window.scrollTo(0,y)}catch(_){t.scrollIntoView()}});
+["wheel","touchstart","keydown","mousedown"].forEach(ev=>window.addEventListener(ev,()=>{userMoved=true},{passive:true,once:true}));
+const toTop=()=>{if(userMoved)return;try{window.scrollTo(0,0)}catch(e){}};
+[0,60,300,800,1500].forEach(t=>setTimeout(toTop,t));window.addEventListener("load",toTop);window.addEventListener("hashchange",toTop);
+try{if("scrollRestoration" in history)history.scrollRestoration="manual"}catch(e){}
+const li=p=>`<li><a href="${p.oa?"https://pmc.ncbi.nlm.nih.gov/articles/"+p.pmc+"/":link(p)}">${esc(p.ab)} (${p.y})</a></li>`;
+document.getElementById("oaList").innerHTML=P.filter(p=>p.oa).map(li).join("");
+document.getElementById("subList").innerHTML=P.filter(p=>!p.oa).map(li).join("");
+document.getElementById("areaGrid").innerHTML=A.map(a=>{const n=a[2].length?P.filter(p=>a[2].some(w=>(p.t+p.k).toLowerCase().includes(w.toLowerCase()))).length:0;return`<div class="card"><h3>${a[0]}</h3><p>${a[1]}</p>${n?`<span class="n">${n} 篇相關論文</span>`:""}</div>`}).join("");
+const sv=document.getElementById("shelf"),box=document.getElementById("shelfBox");
+const draw=()=>{
+const W=box.clientWidth,H=box.clientHeight;if(!W)return;
+const S=[...P].reverse(),n=S.length,base=H-26,gap=Math.max(3,W*.008),sw=Math.min(54,(W-gap*(n+1))/n);
+const total=n*sw+(n-1)*gap,x0=(W-total)/2;
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+let g=`<rect x="0" y="${base}" width="${W}" height="10" rx="2" fill="#c9a77a"/><rect x="0" y="${base+10}" width="${W}" height="6" fill="#8d6b45"/>`;
+S.forEach((p,i)=>{
+const h=(H-70)*(.68+rnd()*.3),x=x0+i*(sw+gap),y=base-h;
+const c=p.oa?"#ff7a86":"#9db8ff",d=p.oa?"#d84a5a":"#6e8fe0";
+const lab=W<520?String(p.y):p.ab+" · "+p.y;
+g+=`<a href="${p.oa?"https://pmc.ncbi.nlm.nih.gov/articles/"+p.pmc+"/":link(p)}" class="spine"><title>${esc(p.t)}</title>
+<rect x="${x}" y="${y}" width="${sw}" height="${h}" rx="3" fill="${c}"/>
+<rect x="${x+sw*.72}" y="${y}" width="${sw*.28}" height="${h}" rx="2" fill="${d}"/>
+<rect x="${x}" y="${y+10}" width="${sw}" height="4" fill="#ffffff66"/><rect x="${x}" y="${y+h-16}" width="${sw}" height="4" fill="#ffffff66"/>
+<text transform="translate(${x+sw*.42},${y+24}) rotate(90)" font-size="${Math.min(14,sw*.42)}" font-weight="700" fill="#0b1f4b">${esc(lab)}</text></a>`;
+});
+sv.setAttribute("viewBox",`0 0 ${W} ${H}`);sv.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>

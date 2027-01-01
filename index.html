@@ -331,7 +331,7 @@ if(!r.length){list.innerHTML='<div class="empty">沒有符合的論文，試試�
 const ys=[...new Set(r.map(p=>p.y))];
 list.innerHTML=ys.map(y=>`<div class="year"><h3>${y}</h3><ul class="pubs">${r.filter(p=>p.y===y).map(p=>`<li class="pub">
 <h4>${esc(p.t)}</h4><p class="au">${p.au}</p>
-<p class="src"><em>${esc(p.j)}</em>, ${esc(p.v)}${p.doi?` · DOI ${esc(p.doi)}`:""}</p>
+<p class="src"><em>${esc(p.j)}</em>, ${esc(p.v)}${p.doi?` · <a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ${esc(p.doi)}</a>`:""}</p>
 <div class="badges">${IF[p.j]?`<span class="badge b-if">IF ${IF[p.j]}</span>`:""}${p.oa?'<span class="badge b-oa">開放取用</span>':p.zh?'<span class="badge b-sub">中文期刊</span>':'<span class="badge b-sub">訂閱期刊</span>'}<span class="badge b-role">${p.role}</span></div>
 <div class="links">${p.oa?`<a href="https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/">閱讀全文（PMC）</a>`:""}<a href="${link(p)}">${p.doi?"出版社頁面":"期刊網站"}</a></div>
 </li>`).join("")}</ul></div>`).join("");
@@ -418,7 +418,7 @@ if(prev!==null&&p.y!==prev){lab.push([prev,gs,x-gap]);x+=gg-gap;gs=x}
 prev=p.y;
 const h=(H-84)*(.68+rnd()*.3),y=base-h;
 const c=p.oa?"#ff7a86":"#9db8ff",d=p.oa?"#d84a5a":"#6e8fe0";
-g+=`<a href="${p.oa?"https://pmc.ncbi.nlm.nih.gov/articles/"+p.pmc+"/":link(p)}" class="spine"><title>${esc(p.y+" · "+p.t)}</title>
+g+=`<a href="${link(p)}" target="_blank" rel="noopener" class="spine"><title>${esc(p.y+" · "+p.t+(p.doi?" · DOI "+p.doi:""))}</title>
 <rect x="${x}" y="${y}" width="${sw}" height="${h}" rx="3" fill="${c}"/>
 <rect x="${x+sw*.72}" y="${y}" width="${sw*.28}" height="${h}" rx="2" fill="${d}"/>
 <rect x="${x}" y="${y+10}" width="${sw}" height="4" fill="#ffffff66"/><rect x="${x}" y="${y+h-16}" width="${sw}" height="4" fill="#ffffff66"/>

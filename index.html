@@ -30,6 +30,9 @@ nav a:hover,nav a:focus-visible{border-color:#ff8a95;outline:none}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:end}
 h1{font-family:"Noto Serif TC",serif;font-weight:800;font-size:clamp(36px,5vw,52px);line-height:1.08;letter-spacing:-.01em;margin:0 0 6px}
 h1 small{display:block;font-size:.42em;font-weight:600;opacity:.85;margin-top:10px;letter-spacing:0}
+.hid{display:flex;gap:clamp(16px,2.5vw,28px);align-items:flex-end;margin-bottom:4px}
+.photo{flex:none;width:clamp(120px,13vw,170px);height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%;border-radius:14px;border:3px solid #ffffff;box-shadow:0 8px 24px #0006;background:#1b2f5e}
+@media(max-width:600px){.photo{width:104px;border-radius:10px}.hid{align-items:center}}
 .role{font-size:17px;margin:14px 0 18px;opacity:.92}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .tags li{border:1px solid #ffffff40;border-radius:999px;padding:4px 12px;font-size:14px}
@@ -184,7 +187,7 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 
 <header class="hero band"><div class="wrap">
 <div>
-<h1>林家惠 助理教授<small>Chia-Hui Lin, PhD, RN</small></h1>
+<div class="hid"><img class="photo" src="https://lh3.googleusercontent.com/d/18FT5p_Ks36QpfpeXQNioibUouUSmN97_" alt="林家惠助理教授照片" width="480" height="647"><h1>林家惠 助理教授<small>Chia-Hui Lin, PhD, RN</small></h1></div>
 <p class="role">長庚科技大學 嘉義分部 護理系<br>國立臺北護理健康大學 護理博士</p>
 <ul class="tags">
 <li>長期照護</li><li>衰弱預防</li><li>安寧緩和</li><li>靈性照護</li><li>生死學</li><li>社區健康促進</li><li>護理教育</li>
